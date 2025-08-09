@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+.header-slect{
+    text-align: center;
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #363636;
+    padding: 2px 15px;
+    box-shadow: 1px 1px 1px rgb(193, 214, 228);
+    font-weight: bold;
+}
+.header-slect:hover{
+    text-align: center;
+    font-family: "Roboto";
+    color: rgb(67, 71, 71);
+    font-size: 16px;
+    box-shadow: 4px 4px 4px rgb(0, 204, 255);
+    font-weight: bold;
+}
+.header-img{
+    width: 160px;
+    height: 35px;
+}
+.header{
+    background: white;
+    margin: auto;
+    margin-bottom: 100px;
+    width:100%;
+    box-shadow: 5px 5px 5px rgb(170, 234, 237);
+    /* position: fixed; */
+    /* margin-bottom: 100px; */
+}
+.icon{
+    color: #515151;
+}
+.header-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-item{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.header-text{
+    color: #000000;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 12px;
+    line-height: 19.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    
+}
+.header-btn{
+    padding: 15px 20px;
+    background: rgb(0, 119, 255);
+    font-family: "Roboto";
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+.header-btn:hover{
+    padding: 15px 20px;
+    background: rgb(1, 219, 253);
+    border-radius: 10px;
+    color: white;
+}
+/* --------------------------------HERO---------------------------- */
+.hero{
+    background-image: url(../images/back.jpg) ;
+    background-repeat: no-repeat;
+    width:100%;
+    height: 580px;
+    border-radius: 10px;
+    margin-top: -90px;
+}
+.hero-title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+    margin-top: 100px;
+    margin-left: 50px;
+}
+.hero-text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+    margin-left: 50px;
+    margin-bottom:60px;
+    margin-top: -20px;
+    opacity: 0.7;
+}
+.hero-link{
+    width: 145px;
+    height:60px;
+    padding: 10px 10px;
+    background: #019EDC;
+    border-radius: 8px;
+    margin-left: 50px;
+    color: #FFFFFF;
+}
+/* -----------------------------------CARD----------------------------------- */
+.card-item-name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.card-title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.card-link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #017BA6;
+}
+.card-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+}
+.card-item{
+    width: 235px;
+    height: 285px;
+    border-radius: 5px;
+    margin: 8px;
+}
+.card-img{
+    width: 235px;
+    height:235px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.card-title{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+/* ---------------------------------SECTION---------------------------------------- */
+.section-title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.section-link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #017BA6;
+}
+.section-item-name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-img{
+    width: 300px;
+    height:300px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.section-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.section-title-name{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.section-text{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 19.8px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+.section-link-name{
+    width: 118px;
+    height: 45px;
+    border-radius: 5px;
+    background:#019EDC;
+    color: #FFFFFF;
+    padding: 10px 10px;
+    margin-top: 25px;
+}
+.section-title1{
+    background: #FF3B3B;
+    color: #FFFFFF;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 13.2px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: -270px;
+}
+.section-span{
+    text-decoration: line-through;
+    opacity: 0.8;
+    font-size: 12px;
+}
+/* -------------------------------LOCAL----------------------------- */
+.local-img{
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+}
+.local-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.local-title{
+    font-family:" Montserrat";
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-bottom: 5px;
+}
+.local-text{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 19.8px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 12px;
+}
+.local-link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 24.75px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    width: 78px;
+    height: 20px;
+    padding: 8px 8px;
+    border-radius: 5px;
+    background: #019EDC;
+    color: #FFFFFF;
+}
+/* ----------------------------SOCIATY----------------------------- */
+.sociaty-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: #222222;
+    width: 100%;
+    height:195px;
+    border-radius: 10px;
+    padding: 10px 10px;
+}
+.sociaty-title{
+    font-family:" Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    /* text-align: center; */
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+.sociaty-text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    /* text-align: center; */
+    vertical-align: middle;
+    color: #FFFFFF;
+    opacity: 0.8;
+}
+.sociaty-item{
+    align-items: center;
+    text-align: center;
+}
+/* -----------------------------company----------------------------- */
+.company-list{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.company-img{
+    width: 320px;
+    height: 180px;
+    border: 2px solid grey;
+
+}
+.company-title{
+    font-family: "Roboto";
+    margin-bottom: 100px;    
+    margin-top: 100px;
+}
+/* -----------------------------FINISH----------------------- */
+.finish{
+    width: 100%;
+    height: 260px;
+    border: 5px;
+    background: #222222;
+}
+.finish-link{
+    color: white;
+    font-family: "Roboto";
+}
+.finish-link:hover{
+    color: rgb(0, 255, 234);
+    font-family: "Roboto";
+    transition:0.5s ease-in;
+}
+.finish-text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    margin-top: 20px;
+    color: rgb(139, 140, 142);
+    vertical-align: middle;
+    width: 388px;
+
+
+}
+.finish-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
